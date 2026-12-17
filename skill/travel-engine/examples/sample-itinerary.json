@@ -1,0 +1,96 @@
+{
+  "destination": "Lisbon, Portugal",
+  "currency": "EUR",
+  "numTravelers": 2,
+  "startDate": "2027-03-10",
+  "budgetTotal": 200,
+  "summary": "A slow, food-first day in Lisbon's oldest quarter. Accommodation not included.",
+  "days": [
+    {
+      "dayNumber": 1,
+      "theme": "Alfama & the river",
+      "activities": [
+        {
+          "id": "d1-a1",
+          "startTime": "09:00",
+          "endTime": "10:30",
+          "title": "Castelo de São Jorge",
+          "description": "Moorish castle with the best views over the city.",
+          "placeName": "Castelo de São Jorge",
+          "lat": 38.7139,
+          "lng": -9.1335,
+          "estimatedCost": 15,
+          "category": "attraction",
+          "bestTimeToVisit": "Right at opening",
+          "crowdLevel": "low",
+          "localTip": "Buy tickets online — the gate queue builds by 10am.",
+          "travelToNext": {
+            "minutes": 12,
+            "mode": "walk",
+            "distanceKm": 0.9
+          }
+        },
+        {
+          "id": "d1-a2",
+          "startTime": "10:45",
+          "endTime": "12:00",
+          "title": "Miradouro de Santa Luzia",
+          "description": "Tiled terrace overlooking Alfama rooftops.",
+          "placeName": "Miradouro de Santa Luzia",
+          "lat": 38.7116,
+          "lng": -9.13,
+          "estimatedCost": 0,
+          "category": "attraction",
+          "bestTimeToVisit": "Late morning",
+          "crowdLevel": "medium",
+          "localTip": "Walk down the stairs behind it to reach quiet lanes tourists miss.",
+          "travelToNext": {
+            "minutes": 15,
+            "mode": "walk",
+            "distanceKm": 1.1
+          }
+        },
+        {
+          "id": "d1-a3",
+          "startTime": "12:30",
+          "endTime": "14:00",
+          "title": "Lunch at a tasca",
+          "description": "Grilled sardines and vinho verde.",
+          "placeName": "Rua de São Pedro, Alfama",
+          "lat": 38.711,
+          "lng": -9.129,
+          "estimatedCost": 25,
+          "category": "food",
+          "bestTimeToVisit": "Weekday lunch",
+          "crowdLevel": "medium",
+          "localTip": "Ask for the prato do dia — cheaper and fresher than the menu.",
+          "travelToNext": {
+            "minutes": 20,
+            "mode": "transit",
+            "distanceKm": 3
+          }
+        },
+        {
+          "id": "d1-a4",
+          "startTime": "14:30",
+          "endTime": "17:00",
+          "title": "MAAT & riverside walk",
+          "description": "Architecture museum and Tagus promenade.",
+          "placeName": "MAAT, Belém",
+          "lat": 38.6957,
+          "lng": -9.1937,
+          "estimatedCost": 55,
+          "category": "activity",
+          "bestTimeToVisit": "Afternoon into sunset",
+          "crowdLevel": "low",
+          "localTip": "Climb the museum roof — free access and great sunset views."
+        }
+      ],
+      "totalEstimatedCost": 190,
+      "totalTravelMinutes": 47
+    }
+  ],
+  "totalDays": 1,
+  "totalEstimatedCost": 190,
+  "generatedAt": "2026-12-17T11:58:46.111Z"
+}

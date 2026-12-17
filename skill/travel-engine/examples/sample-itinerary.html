@@ -1,0 +1,91 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lisbon, Portugal — 1-day itinerary</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--paper:#F6F1E7;--ink:#1F1B16;--mute:#6B6358;--line:#E2D9C8}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 Georgia,"Iowan Old Style",serif}
+main{max-width:860px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:40px;margin:0 0 4px;letter-spacing:-.5px}.sub{color:var(--mute);font-family:system-ui,sans-serif;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.summary{font-size:18px;margin:16px 0 20px}
+.budget{font-family:system-ui,sans-serif;font-size:13px;color:var(--mute)}.bar{height:6px;background:var(--line);border-radius:3px;margin:6px 0 24px}.bar i{display:block;height:100%;background:var(--ink);border-radius:3px}
+#map{height:360px;border-radius:10px;border:1px solid var(--line);margin-bottom:32px}
+.notice{background:#fff8e6;border:1px solid #e9d7a6;padding:10px 14px;border-radius:8px;margin-bottom:20px;font-family:system-ui,sans-serif;font-size:14px}
+.day{margin:0 0 36px}.day header{border-left:4px solid var(--c);padding-left:12px;margin-bottom:12px}
+.day small{color:var(--c);font:600 12px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.1em}.day h2{margin:0;font-size:24px}
+.meta{font:13px system-ui,sans-serif;color:var(--mute)}.meta a{color:var(--c)}
+ol{list-style:none;padding:0;margin:0}
+.act{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px}
+.act.upd{border-color:var(--c);box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 25%,transparent)}
+.time{font:600 14px system-ui,sans-serif;min-width:52px}.time span{color:var(--mute);font-weight:400}
+.body{flex:1}.row{display:flex;justify-content:space-between;gap:10px}.body h3{margin:0;font-size:17px}
+.cost{font:13px system-ui,sans-serif;white-space:nowrap}.place{font:12px system-ui,sans-serif;color:var(--mute)}
+.body p{margin:6px 0}.intel{display:flex;gap:12px;font:12px system-ui,sans-serif;color:var(--mute)}
+.crowd.low{color:#4F6A52}.crowd.medium{color:#A67423}.crowd.high{color:#74383F}
+.tip{margin-top:6px;font-style:italic}.tag{color:var(--c)}
+.leg{font:12px system-ui,sans-serif;color:var(--mute);padding:6px 0 6px 66px}
+footer{color:var(--mute);font:12px system-ui,sans-serif;margin-top:40px}
+</style></head><body><main>
+<div class="sub">1 days · 2 travelers · from 2027-03-10</div>
+<h1>Lisbon, Portugal</h1>
+<p class="summary">A slow, food-first day in Lisbon&#39;s oldest quarter. Accommodation not included.</p>
+
+<div class="budget">Estimated EUR 190 of EUR 200 budget</div>
+<div class="bar"><i style="width:95%"></i></div>
+<div id="map"></div>
+<section class="day" style="--c:#4F6A52">
+    <header><div><small>Day 1</small><h2>Alfama &amp; the river</h2></div>
+    <div class="meta">EUR 190 · 47 min travel · <a href="https://www.google.com/maps/dir/38.7139,-9.1335/38.7116,-9.13/38.711,-9.129/38.6957,-9.1937" target="_blank" rel="noopener">Open day in Google Maps ↗</a></div></header>
+    <ol>
+    <li class="act">
+      <div class="time">09:00<br><span>10:30</span></div>
+      <div class="body">
+        <div class="row"><h3>Castelo de São Jorge</h3><span class="cost">EUR 15/pp</span></div>
+        <div class="place">Castelo de São Jorge · attraction</div>
+        <p>Moorish castle with the best views over the city.</p>
+        <div class="intel"><span>⏰ Right at opening</span><span class="crowd low">crowd: low</span></div>
+        <div class="tip">💡 Buy tickets online — the gate queue builds by 10am.</div>
+      </div>
+    </li>
+    <li class="leg">🚶 12 min walk · 0.9 km</li>
+    <li class="act">
+      <div class="time">10:45<br><span>12:00</span></div>
+      <div class="body">
+        <div class="row"><h3>Miradouro de Santa Luzia</h3><span class="cost">free</span></div>
+        <div class="place">Miradouro de Santa Luzia · attraction</div>
+        <p>Tiled terrace overlooking Alfama rooftops.</p>
+        <div class="intel"><span>⏰ Late morning</span><span class="crowd medium">crowd: medium</span></div>
+        <div class="tip">💡 Walk down the stairs behind it to reach quiet lanes tourists miss.</div>
+      </div>
+    </li>
+    <li class="leg">🚶 15 min walk · 1.1 km</li>
+    <li class="act">
+      <div class="time">12:30<br><span>14:00</span></div>
+      <div class="body">
+        <div class="row"><h3>Lunch at a tasca</h3><span class="cost">EUR 25/pp</span></div>
+        <div class="place">Rua de São Pedro, Alfama · food</div>
+        <p>Grilled sardines and vinho verde.</p>
+        <div class="intel"><span>⏰ Weekday lunch</span><span class="crowd medium">crowd: medium</span></div>
+        <div class="tip">💡 Ask for the prato do dia — cheaper and fresher than the menu.</div>
+      </div>
+    </li>
+    <li class="leg">🚇 20 min transit · 3 km</li>
+    <li class="act">
+      <div class="time">14:30<br><span>17:00</span></div>
+      <div class="body">
+        <div class="row"><h3>MAAT &amp; riverside walk</h3><span class="cost">EUR 55/pp</span></div>
+        <div class="place">MAAT, Belém · activity</div>
+        <p>Architecture museum and Tagus promenade.</p>
+        <div class="intel"><span>⏰ Afternoon into sunset</span><span class="crowd low">crowd: low</span></div>
+        <div class="tip">💡 Climb the museum roof — free access and great sunset views.</div>
+      </div>
+    </li>
+    </ol></section>
+<footer>Planned with Travel Engine. Costs are estimates; check opening hours before you go.</footer>
+</main>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const pins=[{"lat":38.7139,"lng":-9.1335,"t":"Castelo de São Jorge","d":1,"c":"#4F6A52"},{"lat":38.7116,"lng":-9.13,"t":"Miradouro de Santa Luzia","d":1,"c":"#4F6A52"},{"lat":38.711,"lng":-9.129,"t":"Lunch at a tasca","d":1,"c":"#4F6A52"},{"lat":38.6957,"lng":-9.1937,"t":"MAAT & riverside walk","d":1,"c":"#4F6A52"}];
+if(window.L&&pins.length){const m=L.map('map');L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap'}).addTo(m);
+const b=[];pins.forEach(p=>{b.push([p.lat,p.lng]);L.circleMarker([p.lat,p.lng],{radius:7,color:p.c,fillColor:p.c,fillOpacity:.85}).bindTooltip('Day '+p.d+': '+p.t).addTo(m)});m.fitBounds(b,{padding:[30,30]})}
+else document.getElementById('map').style.display='none';
+</script></body></html>
