@@ -6,12 +6,12 @@ if (!dest || !start || !end) {
   console.error('Usage: node weather.mjs "<destination>" YYYY-MM-DD YYYY-MM-DD');
   process.exit(1);
 }
-process.on("unhandledRejection", (e) => { console.log(`Weather unavailable (${e.cause?.code || e.message}). Plan with seasonal norms instead.`); process.exit(0); });
-const g = await (await fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(dest.split(",")[0])}&count=1&language=en&format=json`)).json();
+const getJson = async (u) => { try { return await (await fetch(u)).json(); } catch (e) { console.log(`Weather unavailable (${e.cause?.code || e.message}). Plan with seasonal norms instead.`); process.exit(0); } };
+const g = await getJson((`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(dest.split(",")[0])}&count=1&language=en&format=json`);
 const hit = g.results?.[0];
 if (!hit) { console.error(`Could not geocode "${dest}"`); process.exit(2); }
 const url = `https://api.open-meteo.com/v1/forecast?latitude=${hit.latitude}&longitude=${hit.longitude}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,wind_speed_10m_max&timezone=auto&start_date=${start}&end_date=${end}`;
-const d = (await (await fetch(url)).json()).daily;
+const d = (await getJson(url)).daily;
 if (!d?.time?.length) { console.log("No forecast available for these dates (too far ahead?). Use seasonal norms."); process.exit(0); }
 const label = (c, t) =>
   t >= 38 ? "HEAT WARNING" : t <= 2 ? "COLD" :
